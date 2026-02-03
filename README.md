@@ -1,4 +1,4 @@
-![To-Do List App Screenshot](Screenshot.png)
+![To-Do List App Screenshot](screenshot.png)
 # To Do List App 
 A Simple to-do list web application built using HTML, CSS and JavaScript.
 
